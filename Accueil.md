@@ -5,7 +5,9 @@
 
 > **Jordan HOAREAU & Thomas VIAUD**
 
-Bienvenue sur le Wiki du projet. Nous mettons à jour régulièrement l'avancement de projet et les dernières modifications effectuées.
+Bienvenue sur le Wiki du projet. Nous mettons à jour régulièrement l'avancement et les dernières modifications apportées au code. N'hésitez pas à consulter le changelog des dernières versions.
 
-**Objectif : **
+**Objectif :**
 Ce projet consiste à lire une image .bmp BINAIRE (uniquement composée de pixels blancs ou noirs) et de la transformer en image vectorielle.
+
+[Changelog](coucou)
