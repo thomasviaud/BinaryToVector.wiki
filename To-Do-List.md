@@ -9,7 +9,9 @@
 ***
 
 **A faire :**
-* Tikz
+* Implémentation de la liste des pixels multiples
+* Module Douglas-Peucker
+* Raccorder le module latex
 
 **A corriger :** 
-* Con
+* Présentation et documentation du code
