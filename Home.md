@@ -11,7 +11,7 @@
 Bienvenue sur le Wiki du projet. Nous mettons à jour régulièrement l'avancement et les dernières modifications apportées au code. N'hésitez pas à consulter le changelog des dernières versions.
 
 **Objectif :**
-Ce projet consiste à lire une image .bmp BINAIRE (uniquement composée de pixels blancs ou noirs) et de la transformer en image vectorielle. Pour la lecture de l'image binaire au format BMP nous utilisons les travaux de Thomas BORES ([Bmp_worker](coucou)). Le rendu final est généré dans un fichier Latex puis compilé pour obtenir un fichier PDF vectoriel.
+Ce projet consiste à lire une image .bmp BINAIRE (uniquement composée de pixels blancs ou noirs) et de la transformer en image vectorielle. Pour la lecture de l'image binaire au format BMP nous utilisons les travaux de Thomas BORES ([Bmp_worker](http://sourceforge.net/projects/bmpworker/)). Le rendu final est généré dans un fichier Latex puis compilé pour obtenir un fichier PDF vectoriel.
 
 * **[Changelog](coucou)**
 * **[To Do List](coucou)**
