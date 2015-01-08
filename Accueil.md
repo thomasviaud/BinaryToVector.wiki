@@ -1,7 +1,7 @@
 # Projet d'Algorithmique et de Programmation en C
 
-### Polytech Marseille - 3ème année IRM 
-### Jordan HOAREAU & Thomas VIAUD
+> Polytech Marseille - 3ème année IRM 
+> Jordan HOAREAU & Thomas VIAUD
 
 > ### Vectorisation d'Images Binaires
 Bienvenue sur le Wiki du projet 
