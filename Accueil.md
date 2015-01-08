@@ -1,13 +1,12 @@
 # Vectorisation d'Images Binaires
- 
-***
-test
+
+
 > ### Projet d'Algorithmique et de Programmation en C
 >  **Polytech Marseille - 3ème année Informatique - 2014/2015**
 
 > **Jordan HOAREAU & Thomas VIAUD**
-
-
+ 
+***
 
 Bienvenue sur le Wiki du projet. Nous mettons à jour régulièrement l'avancement et les dernières modifications apportées au code. N'hésitez pas à consulter le changelog des dernières versions.
 
