@@ -9,7 +9,6 @@
 ***
 
 **A faire :**
-* Implémentation de la liste des pixels multiples
 * Module Douglas-Peucker
 * Raccorder le module latex
 
