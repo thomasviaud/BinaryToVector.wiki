@@ -15,11 +15,12 @@ Ce projet consiste à lire une image .bmp BINAIRE (uniquement composée de pixel
 
 **Organisation modulaire actuelle : **
 * Passes       
-* Squelettisation    
+* Squelettisation        
+* Douglas-Peucker  
 * Type Pixel     
 * Type Liste     
 * Interface   
-* Douglas-Peucker   
+   
 
 
 * **[Changelog](https://github.com/thomasviaud/BinaryToVector/wiki/Changelog)**
