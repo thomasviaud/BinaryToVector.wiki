@@ -11,6 +11,9 @@
 **A faire :**
 * Module Douglas-Peucker
 * Raccorder le module latex
+* Créer une fonction d'allocation unique
+* Liberer la mémoire utilisée
+* Créer un menu
 
 **A corriger :** 
 * Présentation et documentation du code
